@@ -1,22 +1,22 @@
 {
   "last_crawl": {
     "SKT": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "success": true,
       "plan_count": 3,
-      "updated_at": "2026-12-11T16:09:29.537329"
+      "updated_at": "2026-12-12T15:25:07.342911"
     },
     "KT": {
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "success": true,
-      "plan_count": 8,
-      "updated_at": "2026-12-10T15:06:59.217265"
+      "plan_count": 9,
+      "updated_at": "2026-12-12T15:25:07.342917"
     },
     "LG": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "success": true,
-      "plan_count": 3,
-      "updated_at": "2026-12-11T16:09:29.537318"
+      "plan_count": 1,
+      "updated_at": "2026-12-12T15:25:07.342919"
     }
   }
 }
